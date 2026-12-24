@@ -38,13 +38,13 @@
     }
   },
   "report": {
-    "start_time": "2026-12-24T17:57:49.662000",
-    "end_time": "2026-12-24T17:57:59.279000",
+    "start_time": "2026-12-24T18:09:16.231000",
+    "end_time": "2026-12-24T18:09:24.514000",
     "environment": "quarto",
-    "git_rev": "4b73278ab2c2056581f6a2b1abf7b985e1c5b384",
+    "git_rev": "b474da290920439e380b15b15adc14ad118fecde",
     "git_dirty": false,
-    "dvc_lock_hash": "sha256:8895f0224d460a8505d3576636be44159443de7d995820d0e9a926b8013a78a5",
-    "calkit_version": "0.55.4.dev59+g5b8eef931",
+    "dvc_lock_hash": "sha256:27ee6c65e84728e4801799d7e9e7771a8bb793fd71786c2ee2fbe24f79416ad0",
+    "calkit_version": "0.56.0",
     "calkit_git_rev": "62dd60df689b29791aef1dc7d374f2ccec889a61",
     "system": {
       "machine_id": "33C4DDA7-7423-5B6A-B86F-EA6859EB058E",

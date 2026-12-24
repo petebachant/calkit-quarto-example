@@ -117,8 +117,8 @@ stages:
       size: 357380
     - path: report.qmd
       hash: md5
-      md5: e161e73366aef0b2fa93ed77e1057a9a
-      size: 937
+      md5: c2dd687fb905e5fd88ddcc8a490f3f55
+      size: 1149
     - path: results/fit.json
       hash: md5
       md5: 7af7f73ca345a9d998b30cfd4f6bf32a
@@ -134,5 +134,5 @@ stages:
     outs:
     - path: report.html
       hash: md5
-      md5: a661bed610df930bfb1fe6b34b289684
-      size: 4271991
+      md5: 1f2be2ef2850bcf08a9a12644eeff8d3
+      size: 4278034
