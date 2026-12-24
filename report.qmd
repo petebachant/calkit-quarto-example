@@ -24,7 +24,7 @@ Peaks of the displacement on a log scale, with the fitted decay.
 The first peaks, which the fit uses.
 :::
 
-The simulation's phase portrait (@fig-phase) spirals in to rest.
+[!! The simulation's phase portrait (@fig-phase) spirals in to rest.][>> Comments live in the source so they're portable.]{#c-6b3ce066 author="Pete Bachant" email="petebachant@gmail.com" date="2026-12-24 18:07"}
 
 ```{r}
 #| label: fig-phase
