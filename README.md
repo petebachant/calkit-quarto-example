@@ -1,6 +1,8 @@
 <!-- TODO: needs human review -->
 
-# Quarto example
+# Calkit Quarto example
+
+Quarto for writing with Julia and Python run independently for the analysis.
 
 A Quarto project whose documents show results from other stages,
 each in its own language and environment:

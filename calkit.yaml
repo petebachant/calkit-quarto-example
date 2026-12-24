@@ -1,10 +1,9 @@
-owner: calkit
-name: example-quarto
+owner: petebachant
+name: calkit-quarto-example
 hub: https://calkit.io
-title: Quarto example
+title: Calkit Quarto example
 description: >-
-  A Julia simulation, a Python notebook that fits it, and an R report that
-  shows values from both, rendered with Quarto.
+  Quarto for writing with Julia and Python run independently for the analysis.
 
 requirements:
   - pixi
@@ -72,3 +71,8 @@ publications:
     kind: report
     title: Damped oscillator
     stage: report
+git_repo_url: https://github.com/petebachant/calkit-quarto-example
+derived_from:
+  project: calkit/example-quarto
+  git_repo_url: https://github.com/calkit/calkit
+  git_rev: 62dd60df689b29791aef1dc7d374f2ccec889a61
